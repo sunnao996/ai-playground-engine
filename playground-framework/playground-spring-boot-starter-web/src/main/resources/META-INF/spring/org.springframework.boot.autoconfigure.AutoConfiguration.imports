@@ -1,0 +1,7 @@
+cn.sunnao.playground.framework.apilog.config.PlaygroundApiLogAutoConfiguration
+cn.sunnao.playground.framework.jackson.config.PlaygroundJacksonAutoConfiguration
+cn.sunnao.playground.framework.swagger.config.PlaygroundSwaggerAutoConfiguration
+cn.sunnao.playground.framework.web.config.PlaygroundWebAutoConfiguration
+cn.sunnao.playground.framework.xss.config.PlaygroundXssAutoConfiguration
+cn.sunnao.playground.framework.banner.config.PlaygroundBannerAutoConfiguration
+cn.sunnao.playground.framework.encrypt.config.PlaygroundApiEncryptAutoConfiguration

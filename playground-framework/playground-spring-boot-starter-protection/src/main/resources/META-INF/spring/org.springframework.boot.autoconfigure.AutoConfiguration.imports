@@ -1,0 +1,4 @@
+cn.sunnao.playground.framework.idempotent.config.PlaygroundIdempotentConfiguration
+cn.sunnao.playground.framework.lock4j.config.PlaygroundLock4jConfiguration
+cn.sunnao.playground.framework.ratelimiter.config.PlaygroundRateLimiterConfiguration
+cn.sunnao.playground.framework.signature.config.PlaygroundApiSignatureAutoConfiguration

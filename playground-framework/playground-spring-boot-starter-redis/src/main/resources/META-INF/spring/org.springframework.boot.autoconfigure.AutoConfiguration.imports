@@ -1,0 +1,2 @@
+cn.sunnao.playground.framework.redis.config.PlaygroundRedisAutoConfiguration
+cn.sunnao.playground.framework.redis.config.PlaygroundCacheAutoConfiguration

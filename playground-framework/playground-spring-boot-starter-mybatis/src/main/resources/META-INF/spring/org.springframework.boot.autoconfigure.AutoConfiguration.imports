@@ -1,0 +1,3 @@
+cn.sunnao.playground.framework.datasource.config.PlaygroundDataSourceAutoConfiguration
+cn.sunnao.playground.framework.mybatis.config.PlaygroundMybatisAutoConfiguration
+cn.sunnao.playground.framework.translate.config.PlaygroundTranslateAutoConfiguration

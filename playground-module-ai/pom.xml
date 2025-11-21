@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>cn.sunnao</groupId>
+        <artifactId>playground</artifactId>
+        <version>${revision}</version>
+    </parent>
+
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>playground-module-ai</artifactId>
+    <packaging>jar</packaging>
+
+    <name>playground-module-ai</name>
+    <description>
+        ai 模块，主要实现调用不同模型服务商接口的能力
+    </description>
+
+    <dependencies>
+        <!-- Web 相关 -->
+        <dependency>
+            <groupId>cn.sunnao</groupId>
+            <artifactId>playground-spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>cn.sunnao</groupId>
+            <artifactId>playground-spring-boot-starter-security</artifactId>
+        </dependency>
+
+        <!-- DB 相关 -->
+        <dependency>
+            <groupId>cn.sunnao</groupId>
+            <artifactId>playground-spring-boot-starter-mybatis</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>

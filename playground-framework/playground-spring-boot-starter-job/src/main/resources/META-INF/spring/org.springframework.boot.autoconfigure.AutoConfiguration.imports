@@ -1,0 +1,2 @@
+cn.sunnao.playground.framework.quartz.config.PlaygroundQuartzAutoConfiguration
+cn.sunnao.playground.framework.quartz.config.PlaygroundAsyncAutoConfiguration
