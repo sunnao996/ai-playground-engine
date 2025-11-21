@@ -34,6 +34,11 @@
             <groupId>cn.sunnao</groupId>
             <artifactId>playground-spring-boot-starter-mybatis</artifactId>
         </dependency>
+
+        <dependency>
+            <groupId>cn.sunnao</groupId>
+            <artifactId>playground-spring-boot-starter-excel</artifactId>
+        </dependency>
     </dependencies>
 
 </project>
